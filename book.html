@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0a2540" />
+<title>Book an Appointment — Ottawa St Medical Centre</title>
+<meta name="description" content="Request an appointment at Ottawa St Medical Centre. We confirm within one business day." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,30..100;1,9..144,400..600,30..100&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <span class="mark">O</span>
+      <span>Ottawa St Medical<small>1535 Ottawa Street · Windsor</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li class="nav-dropdown">
+        <button>Services
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="nav-dropdown-menu">
+          <a href="mental-health.html"><strong>Mental Health</strong><span>Counselling & psychiatric care</span></a>
+          <a href="physical-health.html"><strong>Physical Health</strong><span>Family medicine & follow-up</span></a>
+          <a href="walk-in-clinic.html"><strong>Walk-In Clinic</strong><span>Same-day, no appointment</span></a>
+          <a href="pharmacy.html"><strong>Pharmacy</strong><span>On-site, ground floor</span></a>
+        </div>
+      </li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-ghost">Contact</a>
+      <a href="book.html" class="btn btn-primary">Book Appointment</a>
+      <button class="nav-toggle" aria-label="Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<aside class="drawer">
+  <div class="drawer-panel">
+    <button class="drawer-close" aria-label="Close">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M6 18L18 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <h5>Menu</h5>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <h5>Services</h5>
+    <ul>
+      <li><a href="mental-health.html">Mental Health</a></li>
+      <li><a href="physical-health.html">Physical Health</a></li>
+      <li><a href="walk-in-clinic.html">Walk-In Clinic</a></li>
+      <li><a href="pharmacy.html">Pharmacy</a></li>
+    </ul>
+    <a href="book.html" class="btn btn-primary">Book Appointment</a>
+  </div>
+</aside>
+
+<header class="page-head">
+  <div class="container">
+    <div class="crumb"><a href="index.html">Home</a> <span>·</span> <span>Book</span></div>
+    <h1>Request an appointment.</h1>
+    <p class="lead">Tell us who you are, what you'd like to be seen for, and when works for you. We'll confirm within one business day — usually faster.</p>
+  </div>
+</header>
+
+<section class="section" style="padding-top:40px">
+  <div class="container">
+    <div class="split">
+      <div class="form-card">
+        <form data-w3f data-w3f-key="" data-w3f-subject="Ottawa St Medical — Appointment Request">
+          <div class="form-row">
+            <div class="field">
+              <label for="b-name">Full name</label>
+              <input id="b-name" name="name" type="text" required />
+            </div>
+            <div class="field">
+              <label for="b-dob">Date of birth</label>
+              <input id="b-dob" name="date_of_birth" type="date" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="b-email">Email</label>
+              <input id="b-email" name="email" type="email" required />
+            </div>
+            <div class="field">
+              <label for="b-phone">Phone</label>
+              <input id="b-phone" name="phone" type="tel" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="b-service">Which service?</label>
+            <select id="b-service" name="service" required>
+              <option value="">Choose a service…</option>
+              <option value="mental-health">Mental Health</option>
+              <option value="physical-health">Physical Health</option>
+              <option value="walk-in">Walk-In Clinic</option>
+              <option value="pharmacy">Pharmacy</option>
+              <option value="other">Other / Not sure</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="b-pref-date">Preferred date</label>
+              <input id="b-pref-date" name="preferred_date" type="date" />
+            </div>
+            <div class="field">
+              <label for="b-pref-time">Preferred time</label>
+              <select id="b-pref-time" name="preferred_time">
+                <option value="">Any time</option>
+                <option value="morning">Morning (8am – 12pm)</option>
+                <option value="afternoon">Afternoon (12pm – 5pm)</option>
+                <option value="evening">Evening (5pm – 7pm)</option>
+                <option value="saturday">Saturday</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="b-new">Are you a new patient?</label>
+            <select id="b-new" name="new_patient">
+              <option value="yes">Yes, this is my first visit</option>
+              <option value="returning">No, I've been here before</option>
+              <option value="unsure">Not sure</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="b-reason">What can we help with? <span style="color:var(--muted);font-weight:400">(optional)</span></label>
+            <textarea id="b-reason" name="reason" rows="4" placeholder="A brief note about your concern — keep it general; we'll get the details at your visit."></textarea>
+            <div class="hint">Please don't include sensitive medical information here.</div>
+          </div>
+
+          <div class="form-actions">
+            <span class="form-msg"></span>
+            <button type="submit" class="btn btn-primary">Request appointment <span class="arr">→</span></button>
+          </div>
+        </form>
+        <div class="form-success">
+          <div class="check"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Got it — request received.</h3>
+          <p>We'll confirm your appointment within one business day. If it's urgent, call <a href="tel:+15192530000">(519) 253-0000</a>.</p>
+        </div>
+      </div>
+
+      <aside class="side-card">
+        <h4>What happens next</h4>
+        <div class="row"><span>Step 1</span><strong>You submit</strong></div>
+        <div class="row"><span>Step 2</span><strong>We review</strong></div>
+        <div class="row"><span>Step 3</span><strong>We confirm</strong></div>
+        <div class="row"><span>Typical reply</span><strong>Within 1 day</strong></div>
+        <p style="font-size:.88rem;color:var(--muted);margin:18px 0 0">For walk-in care, no booking needed — just come in. For emergencies, call 911 or visit your nearest ER.</p>
+        <a href="tel:+15192530000" class="btn btn-ghost" style="margin-top:14px">Or call us: (519) 253-0000</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <strong>Ottawa St Medical Centre</strong>
+        <p>Windsor's full-suite medical building. Mental health, physical health, walk-in services, and on-site pharmacy — under one roof at 1535 Ottawa Street.</p>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="mental-health.html">Mental Health</a></li>
+          <li><a href="physical-health.html">Physical Health</a></li>
+          <li><a href="walk-in-clinic.html">Walk-In Clinic</a></li>
+          <li><a href="pharmacy.html">Pharmacy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Visit</h5>
+        <ul>
+          <li>1535 Ottawa Street</li>
+          <li>Windsor, ON</li>
+          <li><a href="https://maps.google.com/?q=1535+Ottawa+Street+Windsor+ON" target="_blank" rel="noopener">Open in maps →</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+15192530000">(519) 253-0000</a></li>
+          <li><a href="mailto:hello@ottawastmedical.ca">hello@ottawastmedical.ca</a></li>
+          <li><a href="book.html">Book a visit</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© <span data-year>2026</span> Ottawa St Medical Centre · Windsor, Ontario</div>
+      <div>Care, considered.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Pre-select service from URL ?service=mental-health
+  (() => {
+    const params = new URLSearchParams(location.search);
+    const s = params.get('service');
+    if (s) {
+      const sel = document.getElementById('b-service');
+      if (sel) {
+        const opt = [...sel.options].find(o => o.value === s);
+        if (opt) sel.value = s;
+      }
+    }
+  })();
+</script>
+<script src="script.js" defer></script>
+</body>
+</html>
